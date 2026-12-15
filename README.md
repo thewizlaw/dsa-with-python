@@ -22,7 +22,7 @@ This is an evolving practice repository; not every topic has a complete set of s
 ## Language and Requirements
 
 - Python 3
-- No third-party packages are required for the current scripts.
+- No third-party packages are required for the current scripts or tests.
 
 ## Getting Started
 
@@ -51,6 +51,16 @@ python3 climbing.py
 ```
 
 Some files include sample inputs and print a result when executed. Other files define methods intended to be used with a problem-specific class or test harness.
+
+## Running Tests
+
+The project includes a small test suite using Python's built-in `unittest` framework. From the repository root, run:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+The tests cover representative cases for Two Sum, Valid Parentheses, and Climbing Stairs. No additional test dependencies are needed.
 
 ## Selected Solutions
 
