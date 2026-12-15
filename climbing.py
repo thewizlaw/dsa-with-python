@@ -1,18 +1,17 @@
-def  main():
-    n = 4
-    s = stairs(n)
-    print(s)
-
 def stairs(n):
-    if n ==0 or n ==1:
+    if n == 0 or n == 1:
         return 1
+
     a = 1
     b = 1
-
-    for _ in range(2, n+1):
-        c = a + b
-        a = b
-        b = c
+    for _ in range(2, n + 1):
+        a, b = b, a + b
     return b
 
-main()
+
+def main():
+    print(stairs(4))
+
+
+if __name__ == "__main__":
+    main()
